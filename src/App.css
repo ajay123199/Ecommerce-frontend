@@ -1,0 +1,46 @@
+*{
+margin: 0;
+}
+
+
+/* App.css */
+
+/* Desktop styles (default) */
+.main-container {
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Responsive for mobile and tablets */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .latest-collection-button {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
+
+
+
+/* ========= Media Queries ========= */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .button-large {
+    width: 100%;
+  }
+}
